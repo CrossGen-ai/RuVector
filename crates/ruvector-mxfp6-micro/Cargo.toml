@@ -1,0 +1,21 @@
+[workspace]
+
+[package]
+name = "ruvector-mxfp6-micro"
+version = "0.1.0"
+edition = "2021"
+description = "MX-FP6 (OCP microscaling) block floating-point compression for vector search (ruvector nightly 2026-11-29)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+
+[dev-dependencies]
+
+[[bin]]
+name = "mxfp6-bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
