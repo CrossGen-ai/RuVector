@@ -1,0 +1,21 @@
+[package]
+name = "ruvector-mixed-width-adc-lanes"
+version = "0.1.0"
+edition = "2021"
+description = "Heterogeneous mixed-width SIMD lanes for product-quantization ADC: 4/8/16-bit subspaces allocated by per-subspace variance so cache stays dense and high-energy dims keep precision (ADR-361)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+rand = "0.8"
+rand_distr = "0.4"
+
+[dev-dependencies]
+rand = "0.8"
+rand_distr = "0.4"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"
+
+[lib]
+path = "src/lib.rs"
