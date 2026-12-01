@@ -1,0 +1,28 @@
+[package]
+name = "ruvector-fp8-e4m3"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.76"
+license = "MIT OR Apache-2.0"
+description = "FP8 E4M3 scalar quantization for ANN vector search (IEEE P3109 / OCP MX FP8 E4M3)"
+keywords = ["vector-search", "fp8", "quantization", "ann", "e4m3"]
+categories = ["algorithms", "mathematics", "science"]
+
+# Detached from parent workspace — standalone PoC crate.
+[workspace]
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[dev-dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[bin]]
+name = "fp8-bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
