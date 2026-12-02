@@ -1,0 +1,28 @@
+[package]
+name = "ruvector-kpq"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.76"
+license = "MIT OR Apache-2.0"
+description = "Kronecker Product Quantization (KPQ) for ANN vector search — codebooks as Kronecker products"
+keywords = ["vector-search", "quantization", "kronecker", "ann", "pq"]
+categories = ["algorithms", "mathematics", "science"]
+
+# Detached from parent workspace — standalone PoC crate.
+[workspace]
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[dev-dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[bin]]
+name = "kpq-bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
