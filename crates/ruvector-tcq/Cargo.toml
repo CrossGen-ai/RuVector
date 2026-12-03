@@ -1,0 +1,21 @@
+[package]
+name = "ruvector-tcq"
+version = "0.1.0"
+edition = "2021"
+description = "Trellis Coded Quantization for vector search (4-state Ungerboeck, 1 bit/dim)."
+license = "MIT OR Apache-2.0"
+
+[workspace]
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[bin]]
+name = "tcq_demo"
+path = "src/bin/tcq_demo.rs"
+
+[[bench]]
+name = "bench"
+path = "benches/bench.rs"
+harness = false
