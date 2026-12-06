@@ -1,0 +1,29 @@
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running `target/release/examples/bench`
+DARR-PQ benchmark
+dim=128 N=50000 queries=500 coarse=64 m_pq=16 k=10 nprobe=8
+brute-force GT built in 805.92ms
+IVF k-means trained: 1.03s; posting sizes avg 781
+PQ codebook trained: 663.71ms
+encode 50000 residuals: 320.29ms
+DARR build (power iter): 28.20ms; avg projection range 7.729
+norm sidecar build: 6.27ms
+
+--- memory (vectors only, excluding coarse centroids & codebooks) ---
+  baseline:              800000 bytes = 0.763 MiB
+  norm-augmented:        850000 bytes = 0.811 MiB (+6.25%)
+  darr-adc:              882768 bytes = 0.842 MiB (+10.35%)
+
+--- recall@10 and latency (nprobe=8) ---
+  baseline-adc         recall@10 = 0.3530   latency = 137.1 us/query   overhead = 0 B/vec
+  norm-augmented-adc   recall@10 = 0.3242   latency = 204.7 us/query   overhead = 1 B/vec
+  darr-adc             recall@10 = 0.3706   latency = 325.0 us/query   overhead = 1 B/vec
+
+--- nprobe sweep: recall@10 ---
+  nprobe |  baseline  |  norm-aug  |   darr    
+  -------+------------+------------+-----------
+      2  |    0.353   |    0.324   |    0.371
+      4  |    0.353   |    0.324   |    0.371
+      8  |    0.353   |    0.324   |    0.371
+     16  |    0.353   |    0.324   |    0.371
+     32  |    0.353   |    0.324   |    0.371

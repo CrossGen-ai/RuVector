@@ -1,0 +1,25 @@
+[workspace]
+
+[package]
+name = "ruvector-darr-pq"
+version = "0.1.0"
+edition = "2021"
+description = "Dominant-Axis Residual Refinement for IVF-PQ: per-posting eigenvector + 1-byte per-vector exact projection for cheap ADC distance correction"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
