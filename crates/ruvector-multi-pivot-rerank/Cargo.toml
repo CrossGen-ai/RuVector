@@ -1,0 +1,23 @@
+[package]
+name = "ruvector-multi-pivot-rerank"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Per-vector multi-pivot (LAESA-style) lower-bound reranking for ANN shortlists"
+homepage = "https://ruv.io"
+
+[features]
+default = []
+
+[dependencies]
+
+[dev-dependencies]
+rand = { workspace = true }
+rand_distr = { workspace = true }
+
+[[bench]]
+name = "bench"
+harness = false
+path = "benches/bench.rs"

@@ -63,6 +63,8 @@ members = [
     "crates/ruvector-edge-authz",
     "crates/ruvector-edge-store",
     "crates/ruvector-edge-index",
+    # Nightly research (2026-12-07): multi-pivot (LAESA-style) lower-bound reranking.
+    "crates/ruvector-multi-pivot-rerank",
     "crates/ruvector-edge-registry",
     "crates/ruvector-edge-snapshot",
     "crates/ruvector-edge-analytics",
