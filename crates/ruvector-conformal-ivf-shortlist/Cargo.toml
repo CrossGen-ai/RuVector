@@ -1,0 +1,17 @@
+[package]
+name = "ruvector-conformal-ivf-shortlist"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Conformal-calibrated candidate shortlist for IVF-PQ: provable recall guarantees from held-out ADC residual quantiles."
+
+[dependencies]
+rand = "0.8"
+rand_distr = "0.4"
+rand_chacha = "0.3"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"
+
+[workspace]
