@@ -1,0 +1,25 @@
+[workspace]
+
+[package]
+name = "ruvector-floyd-rivest-topk"
+version = "0.1.0"
+edition = "2021"
+description = "Floyd-Rivest top-K selection for ANN rerank shortlists in Rust"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
