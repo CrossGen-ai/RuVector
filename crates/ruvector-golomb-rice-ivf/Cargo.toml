@@ -1,0 +1,18 @@
+[workspace]
+
+[package]
+name = "ruvector-golomb-rice-ivf"
+version = "0.1.0"
+edition = "2021"
+description = "Golomb-Rice coded IVF posting lists for ruvector"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+
+[[bench]]
+name = "gr_bench"
+harness = false
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
