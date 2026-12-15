@@ -1,0 +1,36 @@
+[package]
+name = "ruvector-morton-ivf-posting"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Morton (Z-order) curve reordering of IVF posting lists for cache-friendly SIMD scans"
+authors = ["RuVector Nightly Research"]
+readme = "README.md"
+repository = "https://github.com/CrossGen-ai/RuVector"
+keywords = ["vector-database", "ivf", "ann", "morton", "z-order"]
+categories = ["algorithms", "data-structures"]
+
+[workspace]
+# standalone crate: isolated from the parent workspace to avoid transitive pins
+
+[dependencies]
+rand = "0.8"
+rand_pcg = "0.3"
+
+[dev-dependencies]
+rand = "0.8"
+rand_pcg = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+debug = false
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"

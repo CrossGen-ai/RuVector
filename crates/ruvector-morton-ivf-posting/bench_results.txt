@@ -1,0 +1,50 @@
+=== n=200000 d=64 ===
+     Running `target/release/examples/bench 200000 64 10 200`
+bench ruvector-morton-ivf-posting  n=200000 d=64 k=10 queries=200
+
+--------------------------------------------------------------------------------------------------------------
+random                 full   8.339 ms/q  early-abandon   8.092 ms/q  speedup  1.03x  adjacency  11.1962  agree 100.00%
+centroid-distance      full   7.778 ms/q  early-abandon   4.097 ms/q  speedup  1.90x  adjacency   9.1640  agree 100.00%
+morton (z-order)       full   3.731 ms/q  early-abandon   3.412 ms/q  speedup  1.09x  adjacency   4.2291  agree 100.00%
+--------------------------------------------------------------------------------------------------------------
+
+adjacency (mean L2 between consecutive rows, lower = more coherent):
+  random              : 11.1962
+  centroid-distance   : 9.1640
+  morton (z-order)    : 4.2291
+
+note: numbers vary by CPU/OS; captured sample in the research doc.
+
+=== n=200000 d=128 ===
+     Running `target/release/examples/bench 200000 128 10 200`
+bench ruvector-morton-ivf-posting  n=200000 d=128 k=10 queries=200
+
+--------------------------------------------------------------------------------------------------------------
+random                 full   5.427 ms/q  early-abandon   6.162 ms/q  speedup  0.88x  adjacency  15.2125  agree 100.00%
+centroid-distance      full   5.462 ms/q  early-abandon   6.339 ms/q  speedup  0.86x  adjacency  12.4470  agree 100.00%
+morton (z-order)       full   5.467 ms/q  early-abandon   9.082 ms/q  speedup  0.60x  adjacency   6.2347  agree 100.00%
+--------------------------------------------------------------------------------------------------------------
+
+adjacency (mean L2 between consecutive rows, lower = more coherent):
+  random              : 15.2125
+  centroid-distance   : 12.4470
+  morton (z-order)    : 6.2347
+
+note: numbers vary by CPU/OS; captured sample in the research doc.
+
+=== n=100000 d=256 ===
+     Running `target/release/examples/bench 100000 256 10 200`
+bench ruvector-morton-ivf-posting  n=100000 d=256 k=10 queries=200
+
+--------------------------------------------------------------------------------------------------------------
+random                 full   5.354 ms/q  early-abandon   7.876 ms/q  speedup  0.68x  adjacency  21.6136  agree 100.00%
+centroid-distance      full   5.371 ms/q  early-abandon   7.586 ms/q  speedup  0.71x  adjacency  21.0781  agree 100.00%
+morton (z-order)       full   5.355 ms/q  early-abandon  10.190 ms/q  speedup  0.53x  adjacency   8.9851  agree 100.00%
+--------------------------------------------------------------------------------------------------------------
+
+adjacency (mean L2 between consecutive rows, lower = more coherent):
+  random              : 21.6136
+  centroid-distance   : 21.0781
+  morton (z-order)    : 8.9851
+
+note: numbers vary by CPU/OS; captured sample in the research doc.
