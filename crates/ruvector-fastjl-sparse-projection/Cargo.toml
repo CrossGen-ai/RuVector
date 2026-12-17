@@ -1,0 +1,25 @@
+[workspace]
+
+[package]
+name = "ruvector-fastjl-sparse-projection"
+version = "0.1.0"
+edition = "2021"
+description = "FastJL + sparse random projection for pre-rotation and dim reduction before ANN indexing"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+
+[[example]]
+name = "bench"
+path = "examples/bench.rs"
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
