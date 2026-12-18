@@ -21,6 +21,9 @@ exclude = ["crates/prime-radiant", "patches/candle-core-0.8.4", "patches/candle-
     # for now; joins workspace once daemon mode + Unix socket protocol
     # land in iters 92-97.
     "crates/ruos-thermal",
+    # cuckoo-filter-ivf: standalone nightly research crate (ADR-361).
+    # Own ahash dep conflicts the workspace is not interested in resolving.
+    "crates/cuckoo-filter-ivf",
     # rvforge-reader: Tauri v2 desktop app (ADR-289). Standalone workspace —
     # the webview/bundler dependency graph and its feature unification are
     # app-specific and would be paid for by every `cargo build --workspace`.
