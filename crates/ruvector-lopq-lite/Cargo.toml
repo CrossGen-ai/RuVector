@@ -1,0 +1,31 @@
+[package]
+name = "ruvector-lopq-lite"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "LOPQ-lite: per-IVF-cell Procrustes rotation with a shared Product Quantization codebook (ADR-326 nightly 2026-12-22)"
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+
+[[example]]
+name = "lopq_lite_demo"
+path = "examples/lopq_lite_demo.rs"
+
+[[bench]]
+name = "lopq_vs_baselines"
+path = "benches/lopq_vs_baselines.rs"
+harness = false
+
+[lints.rust]
+unused_imports = "allow"
+dead_code = "allow"
+unused_variables = "allow"
+
+[lints.clippy]
+correctness = { level = "deny", priority = -1 }
+suspicious = { level = "deny", priority = -1 }
+needless_range_loop = "allow"
+too_many_arguments = "allow"
