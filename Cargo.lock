@@ -691,6 +691,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "bandit-nprobe-ivf"
+version = "0.1.0"
+dependencies = [
+ "rand 0.8.6",
+]
+
+[[package]]
 name = "base16ct"
 version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"

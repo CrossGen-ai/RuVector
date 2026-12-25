@@ -374,6 +374,7 @@ members = [
     # present under crates/ but neither in members nor exclude, so their
     # tests and lints never ran in CI.
     "crates/ruvector-bet4-ivf-bench",
+    "crates/bandit-nprobe-ivf",
     "crates/ruvector-hnsw-repair",
     "crates/ruvector-temporal-tensor-wasm",
     # NOTE: ruvector-agent-memory is listed once, mid-list next to
