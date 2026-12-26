@@ -10757,6 +10757,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ruvector-sinkhorn-balanced-kmeans-ivf"
+version = "2.3.0"
+dependencies = [
+ "anyhow",
+ "rand 0.8.6",
+ "rand_chacha 0.3.1",
+ "rayon",
+]
+
+[[package]]
 name = "ruvector-snapshot"
 version = "2.3.0"
 dependencies = [
