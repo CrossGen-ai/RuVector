@@ -18,6 +18,8 @@ exclude = ["crates/micro-hnsw-wasm", "crates/ruvector-hyperbolic-hnsw", "crates/
     # land in iters 92-97.
     "crates/ruos-thermal"]
 members = [
+    # Walsh-Hadamard dominant-coefficient rerank (ADR-361, 2026-12-30 nightly).
+    "crates/wht-dominant-rerank",
     "crates/ruvector-acorn",
     "crates/ruvector-acorn-wasm",
     "crates/ruvector-rabitq",

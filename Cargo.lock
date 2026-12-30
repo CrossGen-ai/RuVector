@@ -13811,6 +13811,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "wht-dominant-rerank"
+version = "0.1.0"
+dependencies = [
+ "criterion 0.5.1",
+ "rand 0.8.5",
+ "rand_chacha 0.3.1",
+]
+
+[[package]]
 name = "wide"
 version = "0.7.33"
 source = "registry+https://github.com/rust-lang/crates.io-index"
