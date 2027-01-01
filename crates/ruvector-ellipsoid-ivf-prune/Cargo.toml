@@ -1,0 +1,19 @@
+[package]
+name = "ruvector-ellipsoid-ivf-prune"
+version = "0.1.0"
+edition = "2021"
+description = "Anisotropic bounding ellipsoids for IVF cell pruning. Per-cell low-rank Mahalanobis bounds tighten the spherical ball bound and cut unnecessary posting-list scans at equal recall."
+license = "Apache-2.0 OR MIT"
+
+[dependencies]
+
+[dev-dependencies]
+
+[[example]]
+name = "bench_demo"
+path = "examples/bench_demo.rs"
+
+[[bench]]
+name = "ivf_bench"
+path = "benches/ivf_bench.rs"
+harness = false

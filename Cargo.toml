@@ -18,6 +18,9 @@ exclude = ["crates/micro-hnsw-wasm", "crates/ruvector-hyperbolic-hnsw", "crates/
     # land in iters 92-97.
     "crates/ruos-thermal"]
 members = [
+    # Nightly research (2027-01-01): anisotropic bounding ellipsoids for IVF
+    # cell pruning. Zero-dep PoC, covered by ADR-361.
+    "crates/ruvector-ellipsoid-ivf-prune",
     "crates/ruvector-acorn",
     "crates/ruvector-acorn-wasm",
     "crates/ruvector-rabitq",

@@ -9274,6 +9274,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "ruvector-ellipsoid-ivf-prune"
+version = "0.1.0"
+
+[[package]]
 name = "ruvector-exotic-wasm"
 version = "2.2.2"
 dependencies = [
