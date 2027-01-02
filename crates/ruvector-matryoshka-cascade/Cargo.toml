@@ -1,0 +1,20 @@
+[package]
+name = "ruvector-matryoshka-cascade"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Matryoshka representation learning (MRL) prefix-cascade vector search for ruvector"
+
+[dependencies]
+rand = "0.8"
+rand_distr = "0.4"
+rand_chacha = "0.3"
+
+[[bin]]
+name = "mrl-bench"
+path = "src/bin/mrl_bench.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

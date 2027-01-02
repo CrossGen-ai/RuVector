@@ -9667,6 +9667,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "ruvector-matryoshka-cascade"
+version = "0.1.0"
+dependencies = [
+ "rand 0.8.5",
+ "rand_chacha 0.3.1",
+ "rand_distr 0.4.3",
+]
+
+[[package]]
 name = "ruvector-metrics"
 version = "2.2.2"
 dependencies = [
